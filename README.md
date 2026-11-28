@@ -1,1 +1,0 @@
-# asset-editor-pro-server
