@@ -1,6 +1,6 @@
 
 envVars:
-  - key: BOT_TOKEN
+  - key: 9193748248:AAGuYtqy5N1PzEMgLebm8YtsuYq1mVGTfaM
     sync: false
 
   - key: ADMIN_IDS
